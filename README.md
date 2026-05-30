@@ -35,6 +35,7 @@ npm run dev
 ```
 *Windows Shortcut:* Double-click `start.bat`.  
 Open **[http://localhost:8080](http://localhost:8080)** in your browser!
+<img width="1877" height="966" alt="image" src="https://github.com/user-attachments/assets/4ce67126-9ceb-471a-b5ce-a3995410215e" />
 
 ---
 
